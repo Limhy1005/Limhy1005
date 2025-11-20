@@ -36,5 +36,5 @@ Always improving, always curious. 🤓💻
 - Diploma in Information Technology
 - Tunku Abdul Rahman University of Management and Technology
 
-📫 Contact Me
 - 📧 Email: limhongying15@gmail.com
+- 💼 LinkedIn: [linkedin.com/in/Limhy1005](https://www.linkedin.com/in/limhy1005/)
