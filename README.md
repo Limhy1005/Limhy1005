@@ -1,7 +1,6 @@
 👋 Hi, I'm HONG YING!
 
-I'm a 19-year-old Diploma in Information Technology student from Tunku Abdul Rahman University of Management and Technology (TARUMT). I love building software, learning new tech, and exploring how different systems work behind the scenes.
-Always improving, always curious. 🤓💻
+IT student at TARUMT. I turn coffee ☕ into code 💻, enjoy exploring new technologies, and love understanding how systems tick. Curious by nature, always learning! 🤓
 
 🚀 What I Do
 - Enjoy software development and learning new frameworks
